@@ -49,6 +49,7 @@ const technicalSkills = [
       { name: "Node.js", rating: 3 },
       { name: "Express", rating: 3 },
       { name: "Spring Boot", rating: 3 },
+      { name: ".Net", rating: 3 },
     ],
   },
   {
@@ -65,7 +66,7 @@ const technicalSkills = [
     name: "Mobile Development",
     icon: <SiReact className="text-cyan-400 text-2xl" />,
     description: "Cross-platform mobile apps.",
-    stacks: [{ name: "Flutter", rating: 3 }],
+    stacks: [{ name: "Flutter", rating: 3 },{ name: "Kotlin", rating: 1 }],
   },
   {
     name: "Version Control",

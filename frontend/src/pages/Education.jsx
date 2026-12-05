@@ -27,7 +27,7 @@ const Education = () => {
     {
       number: 3,
       title: "Bachelor of Science Engineering Honours Degree in Computer Science and Engineering - CSE Stream",
-      details: ["1st Semester GPA: 3.6", "2nd Semester GPA: 3.65", "3rd Semester GPA: 3.38","4th Semester GPA: 3.39",],
+      details: ["1st Semester GPA: 3.6", "2nd Semester GPA: 3.65", "3rd Semester GPA: 3.38","4th Semester GPA: 3.39","5th Semester GPA: 3.56","6th Semester GPA: 3.70","7th Semester GPA: ",],
     },
   ];
 

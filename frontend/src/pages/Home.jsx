@@ -7,12 +7,15 @@ import Education from "./Education";
 import Skills from "./Skills";
 import Projects from "./Projects";
 import Volunteering from "./Volunteering";
+import Certifications from "./Certifications";
 
 const Home = () => {
   const socialLinks = [
     { icon: "/LinkedIn.png", url: "https://www.linkedin.com/in/rahavi-sirithar-a2a507292/" },
     { icon: "/Facebook.png", url: "https://www.facebook.com/profile.php?id=100083403225114" },
     { icon: "/GitHub.png", url: "https://github.com/RahaviSiri" },
+    { icon: "/Medium.png", url: "https://medium.com/@rahavi24siri",
+  }
   ];
   return (
     <motion.div
@@ -52,7 +55,7 @@ const Home = () => {
                 <div
                   key={i}
                   onClick={() => window.open(sociallink.url, "_blank")}
-                  className="w-12 h-12 bg-pink-400 rounded-full flex items-center justify-center"
+                  className={`w-12 h-12 bg-pink-400 rounded-full flex items-center justify-center`}
                 >
                   <img src={sociallink.icon} alt="icon" className="w-6 h-8" />
                 </div>
@@ -80,6 +83,7 @@ const Home = () => {
       <Skills/>
       <Projects/>
       <Volunteering/>
+      <Certifications/>
     </motion.div>
   );
 };
