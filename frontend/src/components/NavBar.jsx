@@ -27,6 +27,9 @@ const NavBar = () => {
         <a href="#projects" className="cursor-pointer hover:text-pink-200">
           Projects
         </a>
+        <a href="#certifications" className="cursor-pointer hover:text-pink-200">
+          Certifications
+        </a>
       </nav>
 
       {/* Mobile Toggle Button */}
@@ -40,20 +43,47 @@ const NavBar = () => {
       {/* Mobile Menu */}
       {menuOpen && (
         <div className="absolute top-full left-0 w-full bg-black flex flex-col items-center py-4 gap-4 text-pink-400 text-lg z-10 lg:hidden shadow-lg border-t border-pink-400">
-          <Link to="/" className="cursor-pointer hover:text-pink-200" onClick={toggleMenu}>
+          <Link
+            to="/"
+            className="cursor-pointer hover:text-pink-200"
+            onClick={toggleMenu}
+          >
             Home
           </Link>
-          <a href="#about" className="cursor-pointer hover:text-pink-200" onClick={toggleMenu}>
+          <a
+            href="#about"
+            className="cursor-pointer hover:text-pink-200"
+            onClick={toggleMenu}
+          >
             About
           </a>
-          <a href="#education" className="cursor-pointer hover:text-pink-200" onClick={toggleMenu}>
+          <a
+            href="#education"
+            className="cursor-pointer hover:text-pink-200"
+            onClick={toggleMenu}
+          >
             Education
           </a>
-          <a href="#skills" className="cursor-pointer hover:text-pink-200" onClick={toggleMenu}>
+          <a
+            href="#skills"
+            className="cursor-pointer hover:text-pink-200"
+            onClick={toggleMenu}
+          >
             Skills
           </a>
-          <a href="#projects" className="cursor-pointer hover:text-pink-200" onClick={toggleMenu}>
+          <a
+            href="#projects"
+            className="cursor-pointer hover:text-pink-200"
+            onClick={toggleMenu}
+          >
             Projects
+          </a>
+          <a
+            href="#certifications"
+            className="cursor-pointer hover:text-pink-200"
+            onClick={toggleMenu}
+          >
+            Certifications
           </a>
         </div>
       )}
