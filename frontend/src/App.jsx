@@ -9,6 +9,7 @@ import NavBar from './components/NavBar'
 import Footer from './components/Footer'
 import Volunteering from './pages/Volunteering'
 import Certifications from './pages/Certifications'
+import Experience from './pages/Experience'
 
 const App = () => {
   return (
@@ -22,6 +23,7 @@ const App = () => {
         <Route path="/about" element={<About />} />
         <Route path="/education" element={<Education />} />
         <Route path="/skills" element={<Skills />} />
+        <Route path="/experience" element={<Experience/>} />
         <Route path="/projects" element={<Projects />} />
         <Route path="/volunteering" element={<Volunteering />} />
         <Route path="/certifications" element={<Certifications />} />

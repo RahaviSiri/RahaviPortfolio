@@ -49,7 +49,7 @@ const Certifications = () => {
   ];
 
   return (
-    <section id="certifications" className="min-h-screen bg-black text-white px-6 md:px-20 py-12">
+    <section id="certifications" className="min-h-screen bg-black text-white px-6 md:px-20">
 
       {/* Heading */}
       <motion.div

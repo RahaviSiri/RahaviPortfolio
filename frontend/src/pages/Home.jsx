@@ -8,6 +8,7 @@ import Skills from "./Skills";
 import Projects from "./Projects";
 import Volunteering from "./Volunteering";
 import Certifications from "./Certifications";
+import Experience from "./Experience";
 
 const Home = () => {
   const socialLinks = [
@@ -81,6 +82,7 @@ const Home = () => {
       <About/>
       <Education/>
       <Skills/>
+      <Experience/>
       <Projects/>
       <Volunteering/>
       <Certifications/>
